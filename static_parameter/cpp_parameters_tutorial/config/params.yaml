@@ -1,0 +1,6 @@
+basic_parameter_node:
+  ros__parameters:
+    parameter_string: "vision_from_yaml"
+    parameter_int: 99
+    parameter_bool: true
+    parameter_vector: [7, 8, 9]
