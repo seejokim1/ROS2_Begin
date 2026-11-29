@@ -5,7 +5,7 @@ Ubuntu 24.04 + ROS 2 Jazzy 입문 강의 예제 모음입니다.
 
 | # | 주제 | 폴더 | 패키지 | 영상 |
 |---|---|---|---|---|
-| 1 | ROS 2 정적 파라미터 (Static Parameter) 생성 | [static_parameter](./static_parameter) | `cpp_parameters_tutorial` | [YouTube](https://www.youtube.com/@SeeJo-Kim) |
+| 1 | ROS 2 정적 파라미터 (Static Parameter) 생성 | [static_parameter](./static_parameter) | `cpp_parameters_tutorial` | [YouTube](https://www.youtube.com/watch?v=lVZIvJRQKiA) |
 
 ---
 
